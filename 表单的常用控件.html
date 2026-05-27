@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>表单的常用控件</title>
+</head>
+<body>
+    <h1>欢迎来到我的网页</h1>
+    <form action="https://search.jd.com/Search" method="get" target="_blank">
+        <!-- value预先填好的内容，maxlength属性是限制用户输入的最大字符数 -->
+        姓名：<input type="text" name="name" value="喵帕斯" maxlength="8">
+        <br>
+        年龄：<input type="text" name="age" value="10000000" maxlength="8">
+        <br>
+        <!-- type属性的radio值里面代表着单选框 -->
+         <!-- checked属性是单选框默认选中的属性 -->
+        性别:<input type="radio" name="sex" value="男" checked>男
+            <input type="radio" name="sex" value="女" >女
+            </input><br>
+            <!-- type属性的checkbox值里面代表着复选框 -->
+            <!-- checked属性是复选框默认选中的属性 -->  
+        爱好：<input type="checkbox" name="hobby" value="读书">读书
+             <input type="checkbox" name="hobby" value="看电影">看电影
+             <input type="checkbox" name="hobby" value="电影">电影
+             <input type="checkbox" name="hobby" value="运动">运动
+             <input type="checkbox" name="hobby" value="游戏">游戏
+             <input type="checkbox" name="hobby" value="唱" checked>唱
+             <input type="checkbox" name="hobby" value="跳" checked>跳
+             <input type="checkbox" name="hobby" value="rap" checked>rap
+             <br>
+             <!-- name,Value属性是必须要填的在复选框或单选框中填的属性   -->
+        其他：<textarea name="other" rows="5" cols="22"></textarea><br>
+             <!-- textarea标签是文本域的作用,纵然输入多行的内容  -->
+                <!-- rows属性是设置文本框的行数，cols属性是设置文本框的列数 -->
+        籍贯：<select name="place">
+                    <option value="北京">北京</option>
+                    <option value="上海">上海</option>
+                    <option value="天津">天津</option>
+                    <option value="河北">河北</option>
+                    <option value="山西">山西</option>
+                    <option value="内蒙古">内蒙古</option>
+                    <option value="辽宁">辽宁</option>
+                    <option value="吉林">吉林</option>
+                    <option value="黑龙江">黑龙江</option>
+                    <option value="江苏">江苏</option>
+                    <option value="浙江">浙江</option>
+                    <option value="安徽">安徽</option>
+                    <option value="福建">福建</option>
+                    <option value="江西" selected>江西</option>
+                    <option value="山东">山东</option>
+                    <option value="河南">河南</option>
+                    <option value="湖北">湖北</option>
+                    <option value="湖南">湖南</option>
+                    <option value="广东">广东</option>
+                    <option value="广西">广西</option>
+                    <option value="海南">海南</option>
+                    <option value="重庆">重庆</option>
+                    <option value="四川">四川</option>
+                    <option value="贵州">贵州</option>
+                    <option value="云南">云南</option>
+                    <option value="西藏">西藏</option>
+                    <option value="陕西">陕西</option>
+                    <option value="甘肃">甘肃</option>
+                    <option value="青海">青海</option>
+                    <option value="宁夏">宁夏</option>
+                    <option value="新疆">新疆</option>
+                    <option value="香港">香港</option>
+                    <option value="澳门">澳门</option>
+                    <option value="台湾">台湾</option> 
+            </select><br>
+                <!-- select标签是下拉列表的作用 -->
+                <!-- option标签是下拉列表中的选项 -->
+                 <!-- selected属性是选项默认选中的属性 -->
+                <!-- value属性是选项的值，用户选择这个选项后会把这个值提交给服务器 -->              
+            <input type="hidden" name="hidden" value="这是一个隐藏的输入框">
+             <!-- type属性的hidden值里面代表着隐藏的输入框 -->
+             <!-- 这种输入框用户是看不到的但是它会把里面的内容传给服务器 -->
+             <!-- 这种输入框一般用来存储一些不需要用户修改的内容 -->
+             <!-- 例如用户的id，或者一些状态信息等 --> 
+
+
+              <!-- 第一种提交按钮 -->
+            <button>提交</button>
+              <!-- 第二种提交按钮 -->
+               <!-- 其中name属性不能写，会被提交到服务器 -->
+            <!-- <input type ="submit" value="提交"> -->
+             <button type="reset">重置</button>
+              <!-- type属性的reset值里面代表着重置按钮 -->
+              <!-- 点击这个按钮会把表单里面的内容重置为默认值 -->
+            <button type="button" >点我没用</button>
+            <!-- 普通按钮，点击没有任何效果，需要配合JavaScript使用  -->
+
+
+    </form>        
+</body>
+</html>

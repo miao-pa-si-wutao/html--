@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>表单的特殊控件</title>
+</head>
+<body>
+    <header>
+        <h1>网站标题</h1>
+        <label for="username">
+            <h2>百度搜索</h2>
+        </label>
+    </header>
+    <form action="https://www.baidu.com/s" method="GET">
+        <fieldset>
+            <legend>百度搜索</legend>
+            <!-- Legend标签是fieldset标签的标题 -->
+            <br>
+            <label for="username">百度搜索</label>
+            <!-- label是关联标签，label标签的for属性是关联标签的id属性 -->
+            <input type="text" id="username" name="wd" placeholder="请输入搜索内容"><br>
+            <!-- Placeholder属性是预填选内容 -->
+            <label>
+        </fieldset> 
+        <!-- fieldset标签作用是分类框架 -->
+        <label></label>           
+        123<input type="text" name="wd" placeholder="请输入搜索内容">
+        </label><br>
+        <!-- 这是关联的第二种方式，直接把输入框放在label标签里面就可以了，不需要for属性和id属性了。<br> -->
+        <button>搜索</button>
+        <button disabled>重置</button>
+        <!-- disabled属性是禁用标签的功能，用户点击这个按钮的时候，按钮的功能被禁用。 -->
+    </form>
+</body>
+</html>

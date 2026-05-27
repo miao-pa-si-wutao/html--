@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>表单_基本结构</title>
+</head>
+<body>
+    <h1>表单_基本结构</h1>
+    <!-- form签是表单标签用来搜集用户输入的内容传给服务器 -->
+     <!-- action属性标签是表单提交给的网址地址，target属性标签是表单提交给的网址打开方式，_blank代表在新窗口打开 -->
+      <form action="https://search.jd.com/search" target="_blank">
+       <!-- input标签是输入框标签，根据type属性的值不同会有不同的效果 -->
+        <!-- 其中里面的type属性代表输入类型中数字或文字，name属性代表输入框的名字 -->
+        <input type="text" name="keyword">
+        <!-- button标签提交表单的标签 -->
+        <button>京东搜索</button>
+    </form>
+    <hr>
+    <form action="https://www.baidu.com/s" target="_blank">
+        <input type="text" name="wd">
+        <button>百度搜索</button>
+    </form>
+</body>
+</html>

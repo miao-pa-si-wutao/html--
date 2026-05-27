@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head><title>行内元素与块级元素</title>
+        <meta charset="utf-8">
+    </head>
+    <body>
+    <!-- 以下内容为
+    块级元素     -->
+    <!-- 块级元素是自己会的标签 -->
+        <!-- 语义是标签的含义，标签的含义是标签的语义 -->
+         <!-- 语义含义非常重要但是默认效果并不重要 -->
+        <h1></h1> <!-- H1的语义是标题的意思 -->
+        <p></p> <!-- P的语义是段落的意思 -->
+        <div></div> <!--语义为 无 -->
+        <!-- 块级元素绝大部分情况下既可以嵌套块级元素也可以嵌套行内元素     -->
+         <!-- 但少部分情况下不行，如标题标签不能嵌套标题标签，段落标签不能嵌套块级元素 -->
+<!-- 行内元素是不会自己换行的标签           -->
+        堂
+        <!-- 行内元素可以全嵌套行内元素但不能嵌套绝大部分块级元素 -->
+        <input type="text" name="username">
+        <div>
+            <span>用户名</span>
+            <input type="text" name="username">
+        </div>
+        <span>用户名
+            <input type="text" name="username"></input>
+        </span>
+        <span>用户名<input type="text" name="username"></input></span>
+    </body>
+    

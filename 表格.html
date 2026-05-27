@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>表格</title>
+    <ol>
+        <li>创建一个表格先创建table标签</li>
+        <li>在在table标签里面写入caption标题信息标签</li>
+        <li>然后再分别写入thead,tbody和tfoot标签构成表头和表的内容以及表的总结</li>
+    </ol>
+</head>
+<body>
+    <h1>表格</h1>
+    <!-- 01：border的属性是调整表格最外边的框架与里边的单元表格的间距 -->
+    <!-- 02：还有高和宽属性，表示表格高和宽的至少最小宽度和高度的最小值 -->
+    <!-- 03：cellspacing属性表的表示单元格的间距 -->
+    <table border="1" width="500" height="309" cellspacing="0">
+        <caption>饮料信息表</caption>
+    <!-- 表的头，身体还有脚都可以使用宽和高的属性     -->
+    <!-- 其中align和valign属性可以控制里面内容所在的位置,你想整列或整竖  -->
+        <thead height="50" align="center" valign="middle">
+            <tr>
+                <th>名称</th>
+                <th>颜色</th>
+                <th>价格</th>
+            </tr>
+        </thead>
+        <tbody height="200" align="center" valign="middle">
+            <tr height="50" align="center" valign="middle">
+                <td>水</td>
+                <td>无</td>
+                <td>1</td>
+            </tr>
+            <tr height="50" align="center" valign="middle">
+                <!-- 其中td的或th单独的单元格，长和宽属性都会影响这一竖或这一行 -->
+                 <!-- align属性和valign属性只会影响自身 -->
+                <td width="200" height="50" align="center" valign="middle">茶</td>
+                <td>无</td>
+                <td>1.2</td>
+            </tr>
+            <tr height="50" align="center" valign="middle">
+                <td>咖啡</td>
+                <td>黑</td>
+                <td>6</td>
+            </tr>
+            <tr>
+                <td>酒</td>
+                <td>浅黄</td>
+                <td>5</td>
+            </tr>
+        </tbody>
+        <tfoot height="50" align="center" valign="middle">
+            <tr>
+                <td>3</td>
+                <td>3</td>
+                <td>13.2</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>
